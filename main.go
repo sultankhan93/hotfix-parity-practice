@@ -1,3 +1,5 @@
+// main.go is the entry point for the hotfix-parity CLI.
+//
 // hotfix-parity checks whether hotfixes merged into GitFlow-style patch
 // branches (e.g. hotfix/2.0.1, hotfix/2.0.2) have also landed on an
 // in-flight release branch (e.g. release/3.0).
